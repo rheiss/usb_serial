@@ -1,0 +1,17 @@
+[project]
+name = "serialhub"
+version = "0.1.0"
+description = "Console server + TUI for multi-port USB-to-RS232 hubs (e.g. StarTech ICUSB23216FD)"
+requires-python = ">=3.11"
+dependencies = [
+    "pyserial>=3.5",
+    "aiohttp>=3.9",
+    "textual>=0.60",
+]
+
+[project.scripts]
+serialhub = "serialhub.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
